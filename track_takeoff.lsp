@@ -1,6 +1,6 @@
 ;;; ==========================================================================
 ;;; Track Geometry & Sleeper Quantity Takeoff Utility (AutoCAD / Civil 3D)
-;;; Author: Vaduva Iulian Andrei (UTCB - CFDP)
+;;; Author:  Iulian Andrei V
 ;;; Description: Calculates total 2D/3D alignment length from selected lines,
 ;;;              polylines, or arcs and estimates sleeper quantities based on
 ;;;              user-defined spacing (e.g., 1666 sleepers/km -> 0.60 m step).
